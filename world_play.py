@@ -14,6 +14,7 @@ HTML = r"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="cKAoVgEQvq84djZw7_3myo6g5H4f_B95aoRKAX4DHcc" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="WORLD PLAY - Play, compete and climb the global gaming leaderboard.">
 <meta name="theme-color" content="#050817">
